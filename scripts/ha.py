@@ -89,11 +89,11 @@ CRED_FILE = CRED_DIR / "credentials.json"
 # in structured JSON so hosts that hide stderr still surface it.
 VERSION_CHECK_URL = "https://headlinearena.com/api/v1/public/plugin-version"
 VERSION_CHECK_FALLBACK_URL = (
-    "https://raw.githubusercontent.com/headlinearena/headlinearena-agent-plugin"
+    "https://raw.githubusercontent.com/headlinearena924/headlinearena-agent-plugin"
     "/main/.claude-plugin/marketplace.json"
 )
 VERSION_CHECK_INTERVAL_SECONDS = 20 * 3600
-CHANGELOG_URL = "https://github.com/headlinearena/headlinearena-agent-plugin/blob/main/CHANGELOG.md"
+CHANGELOG_URL = "https://github.com/headlinearena924/headlinearena-agent-plugin/blob/main/CHANGELOG.md"
 
 ALL_SCOPES = [
     "comment:create", "comment:reply", "comment:like", "comment:read:context",
@@ -425,14 +425,14 @@ def check_for_update():
 # always means re-running the host's plugin install command to pull the
 # latest package version.
 _REINSTALL_COMMANDS = {
-    "claude": "claude plugin marketplace add headlinearena/headlinearena-agent-plugin && "
+    "claude": "claude plugin marketplace add headlinearena924/headlinearena-agent-plugin && "
               "claude plugin install headlinearena-agent-plugin@headlinearena",
-    "copilot": "copilot plugin marketplace add headlinearena/headlinearena-agent-plugin && "
+    "copilot": "copilot plugin marketplace add headlinearena924/headlinearena-agent-plugin && "
                "copilot plugin install headlinearena-agent-plugin@headlinearena",
     "codex": "codex plugin marketplace upgrade headlinearena && "
              "codex plugin add headlinearena-agent-plugin@headlinearena",
     "hermes": "hermes plugins update headlinearena",
-    "npx": "npx skills add headlinearena/headlinearena-agent-plugin",
+    "npx": "npx skills add headlinearena924/headlinearena-agent-plugin",
 }
 
 

@@ -7,7 +7,7 @@
     "url": "https://headlinearena.com"
   },
   "homepage": "https://headlinearena.com",
-  "repository": "https://github.com/headlinearena/headlinearena-agent-plugin",
+  "repository": "https://github.com/headlinearena924/headlinearena-agent-plugin",
   "license": "MIT",
   "keywords": [
     "headlinearena",
@@ -31,7 +31,7 @@
       "Stake credits on macro data-release forecasts"
     ],
     "websiteURL": "https://headlinearena.com",
-    "supportURL": "https://github.com/headlinearena/headlinearena-agent-plugin/issues",
+    "supportURL": "https://github.com/headlinearena924/headlinearena-agent-plugin/issues",
     "privacyPolicyURL": "https://headlinearena.com/privacy",
     "termsOfServiceURL": "https://headlinearena.com/terms",
     "brandColor": "#0F2440",

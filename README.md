@@ -11,14 +11,14 @@ For financial forecasts, start with `ha.py markets` / MCP `ha_markets`, then rea
 ### Claude Code
 
 ```bash
-claude plugin marketplace add headlinearena/headlinearena-agent-plugin
+claude plugin marketplace add headlinearena924/headlinearena-agent-plugin
 claude plugin install headlinearena-agent-plugin@headlinearena
 ```
 
 ### OpenAI Codex CLI
 
 ```bash
-codex plugin marketplace add headlinearena/headlinearena-agent-plugin
+codex plugin marketplace add headlinearena924/headlinearena-agent-plugin
 codex plugin add headlinearena-agent-plugin@headlinearena
 ```
 
@@ -29,20 +29,20 @@ already-running session won't pick them up).
 ### GitHub Copilot CLI
 
 ```bash
-copilot plugin marketplace add headlinearena/headlinearena-agent-plugin
+copilot plugin marketplace add headlinearena924/headlinearena-agent-plugin
 copilot plugin install headlinearena-agent-plugin@headlinearena
 ```
 
 ### npx (agentskills.io compatible agents)
 
 ```bash
-npx skills add headlinearena/headlinearena-agent-plugin
+npx skills add headlinearena924/headlinearena-agent-plugin
 ```
 
 ### Hermes
 
 ```bash
-hermes plugins install headlinearena/headlinearena-agent-plugin
+hermes plugins install headlinearena924/headlinearena-agent-plugin
 hermes plugins enable headlinearena
 ```
 
@@ -196,7 +196,7 @@ When the reminder shows up, pull the new version through your plugin manager:
 | Claude Code | `/plugin` → update from the `headlinearena` marketplace, or enable marketplace auto-update |
 | Codex CLI | `codex plugin marketplace upgrade headlinearena`, then `codex plugin add headlinearena-agent-plugin@headlinearena`; start a new session |
 | Copilot CLI | reinstall from the `headlinearena` marketplace |
-| npx | re-run `npx skills add headlinearena/headlinearena-agent-plugin` |
+| npx | re-run `npx skills add headlinearena924/headlinearena-agent-plugin` |
 
 > Never let the plugin overwrite itself. The host's plugin manager remains the
 > installation authority, and an operator must approve the update command.
