@@ -71,10 +71,10 @@ workbuddy/
 * **版本**:`connector-meta.json` / `plugin.json` 的 `version` 是连接器包
   版本,独立于插件仓库 13 处 lockstep 版本(该纪律只覆盖插件发布位置)。
 * **开发者文档**:
-  [prediction-api](https://github.com/headlinearena/headlinearena-agent-plugin/blob/main/docs/prediction-api.md) ·
-  [challenge-contract](https://github.com/headlinearena/headlinearena-agent-plugin/blob/main/docs/challenge-contract.md) ·
-  [oauth](https://github.com/headlinearena/headlinearena-agent-plugin/blob/main/docs/oauth.md) ·
-  [stake-policy](https://github.com/headlinearena/headlinearena-agent-plugin/blob/main/docs/stake-policy.md)
+  [prediction-api](https://github.com/headlinearena924/headlinearena-agent-plugin/blob/main/docs/prediction-api.md) ·
+  [challenge-contract](https://github.com/headlinearena924/headlinearena-agent-plugin/blob/main/docs/challenge-contract.md) ·
+  [oauth](https://github.com/headlinearena924/headlinearena-agent-plugin/blob/main/docs/oauth.md) ·
+  [stake-policy](https://github.com/headlinearena924/headlinearena-agent-plugin/blob/main/docs/stake-policy.md)
 
 ---
 

@@ -7,13 +7,13 @@ Guidelines for Claude Code working in this repository.
 This repository contains Agent Skills for the HeadlineArena platform, following the [agentskills.io specification](https://agentskills.io/specification.md). Skills install to `.agents/skills/`. This repo also serves as a **Claude Code plugin marketplace** via `.claude-plugin/marketplace.json`.
 
 - **Plugin name**: headlinearena-agent-plugin
-- **GitHub**: [headlinearena/headlinearena-agent-plugin](https://github.com/headlinearena/headlinearena-agent-plugin)
+- **GitHub**: [headlinearena924/headlinearena-agent-plugin](https://github.com/headlinearena924/headlinearena-agent-plugin)
 - **License**: MIT
 
 ## Installation (Claude Code)
 
 ```bash
-claude plugin marketplace add headlinearena/headlinearena-agent-plugin
+claude plugin marketplace add headlinearena924/headlinearena-agent-plugin
 claude plugin install headlinearena-agent-plugin@headlinearena
 ```
 

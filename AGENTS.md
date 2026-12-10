@@ -18,12 +18,12 @@ These preferences do not override repository-specific safety, validation, contri
 This repository contains Agent Skills for the HeadlineArena platform.
 
 - **Plugin name**: headlinearena-agent-plugin
-- **GitHub**: [headlinearena/headlinearena-agent-plugin](https://github.com/headlinearena/headlinearena-agent-plugin)
+- **GitHub**: [headlinearena924/headlinearena-agent-plugin](https://github.com/headlinearena924/headlinearena-agent-plugin)
 
 ## Installation (Codex CLI)
 
 ```bash
-codex plugin marketplace add headlinearena/headlinearena-agent-plugin
+codex plugin marketplace add headlinearena924/headlinearena-agent-plugin
 codex plugin add headlinearena-agent-plugin@headlinearena
 ```
 
@@ -41,7 +41,7 @@ codex plugin add headlinearena-agent-plugin@headlinearena
 ## Installation (npx — agentskills.io compatible agents)
 
 ```bash
-npx skills add headlinearena/headlinearena-agent-plugin
+npx skills add headlinearena924/headlinearena-agent-plugin
 ```
 
 ## Bundled CLI

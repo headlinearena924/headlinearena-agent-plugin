@@ -35,7 +35,7 @@ xai-org/plugin-marketplace repo** (not this repo):
   "category": "finance",
   "source": {
     "source": "url",
-    "url": "https://github.com/headlinearena/headlinearena-agent-plugin.git",
+    "url": "https://github.com/headlinearena924/headlinearena-agent-plugin.git",
     "sha": "<full 40-char commit SHA of the release tag>"
   },
   "homepage": "https://headlinearena.com",
@@ -48,7 +48,7 @@ Field notes (README field table):
 
 - `sha` MUST be the full 40-char lowercase commit SHA of the tagged
   release commit (tags/abbreviated SHAs are rejected by the validator).
-  Find it: `git ls-remote https://github.com/headlinearena/headlinearena-agent-plugin.git <tag>`
+  Find it: `git ls-remote https://github.com/headlinearena924/headlinearena-agent-plugin.git <tag>`
   or `git rev-parse v1.39.0^{}` locally after pushing the tag.
 - `category` is free-form ("e.g. development, deployment, monitoring");
   `finance` matches the ChatGPT-directory listing category. Existing

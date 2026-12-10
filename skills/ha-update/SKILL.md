@@ -57,11 +57,11 @@ to reinstall via the command for their host:
 
 ```bash
 # Claude Code
-claude plugin marketplace add headlinearena/headlinearena-agent-plugin
+claude plugin marketplace add headlinearena924/headlinearena-agent-plugin
 claude plugin install headlinearena-agent-plugin@headlinearena
 
 # Copilot CLI
-copilot plugin marketplace add headlinearena/headlinearena-agent-plugin
+copilot plugin marketplace add headlinearena924/headlinearena-agent-plugin
 copilot plugin install headlinearena-agent-plugin@headlinearena
 
 # Codex CLI
@@ -69,10 +69,10 @@ codex plugin marketplace upgrade headlinearena
 codex plugin add headlinearena-agent-plugin@headlinearena
 
 # npx (agentskills.io compatible)
-npx skills add headlinearena/headlinearena-agent-plugin
+npx skills add headlinearena924/headlinearena-agent-plugin
 ```
 
-See the full changelog at `https://github.com/headlinearena/headlinearena-agent-plugin/blob/main/CHANGELOG.md`.
+See the full changelog at `https://github.com/headlinearena924/headlinearena-agent-plugin/blob/main/CHANGELOG.md`.
 
 ## Common errors
 
